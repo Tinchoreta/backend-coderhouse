@@ -25,7 +25,7 @@
   "homepage": "https://github.com/Tinchoreta/backend-coderhouse#readme",
   "dependencies": {
     "@faker-js/faker": "^8.0.2",
-    "axios": "^1.4.0",
+    "axios": "^1.23.0",
     "bcrypt": "^5.0.1",
     "chokidar": "^3.5.3",
     "commander": "^11.0.0",
@@ -54,7 +54,7 @@
     "socket.io": "^4.6.1",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^5.0.0",
-    "twilio": "^4.14.1",
+    "twilio": "^4.23.0",
     "winston": "^3.10.0"
   },
   "devDependencies": {
